@@ -100,6 +100,12 @@ function Games() {
       record: '0:06',
       link: 'https://www.linkedin.com/games/wend',
       note: 'Weave through words.'
+    },
+    {
+      name: 'Sumbreak',
+      record: '0:02',
+      link: 'https://www.linkedin.com/games/sumbreak',
+      note: 'Merge identical numbers until one tile remains.'
     }
   ];
 
